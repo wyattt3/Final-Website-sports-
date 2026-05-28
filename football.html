@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kansas City Chiefs Facts</title>
+  <style>
+    :root {
+      --red: #e31837;
+      --gold: #ffb81c;
+      --dark: #111827;
+      --light: #f8fafc;
+      --card: #ffffff;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #fff7f8, #fffaf0);
+      color: var(--dark);
+    }
+    header {
+      background: linear-gradient(90deg, var(--red), #b3122d);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.4rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .intro {
+      background: rgba(255,255,255,0.8);
+      border-left: 6px solid var(--gold);
+      padding: 18px 20px;
+      border-radius: 14px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+      border-top: 6px solid var(--red);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--red);
+    }
+    .card p, .card li {
+      color: #1f2937;
+      line-height: 1.5;
+      margin: 0;
+    }
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      font-weight: bold;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 18px 10px 32px;
+      font-size: 0.95rem;
+    }
+    .note {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    a { color: var(--red); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kansas City Chiefs Facts</h1>
+    <p>Fast facts about one of the NFL’s most successful teams</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <strong>Team snapshot:</strong> The Kansas City Chiefs were founded in 1959 by Lamar Hunt, began play in 1960 as the Dallas Texans, moved to Kansas City in 1963, and now play at GEHA Field at Arrowhead Stadium [web:7][web:8][web:10].
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="badge">History</div>
+        <h2>How they started</h2>
+        <ul>
+          <li>Founded as the Dallas Texans in 1959.</li>
+          <li>Renamed the Chiefs after moving to Kansas City in 1963.</li>
+          <li>Became an NFL team after the AFL-NFL merger in 1970.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Championships</div>
+        <h2>Major titles</h2>
+        <ul>
+          <li>Super Bowl titles: 4.</li>
+          <li>AFL championships: 3.</li>
+          <li>Recent Super Bowl wins include 2020, 2023, and 2024.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Stadium</div>
+        <h2>Home field</h2>
+        <ul>
+          <li>Play at GEHA Field at Arrowhead Stadium.</li>
+          <li>Arrowhead is famous for its loud crowd noise.</li>
+          <li>The stadium opened in 1972.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Notable names</div>
+        <h2>Key people</h2>
+        <ul>
+          <li>Owner: Clark Hunt.</li>
+          <li>Head coach: Andy Reid.</li>
+          <li>Star quarterback era: Patrick Mahomes.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Team records</div>
+        <h2>Franchise leaders</h2>
+        <ul>
+          <li>Most passing yards: Len Dawson.</li>
+          <li>Most rushing yards: Jamaal Charles.</li>
+          <li>Most receptions: Tony Gonzalez.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Fun fact</div>
+        <h2>Arrowhead noise record</h2>
+        <p>Chiefs fans helped set a world record for stadium noise at 142.2 decibels in 2014 [web:1].</p>
+      </div>
+    </section>
+
+    <p class="note">Sources used for the facts on this page: NFL Football Operations, Pro Football Hall of Fame, and the NFL team page [web:1][web:7][web:10].</p>
+  </main>
+    <div style="text-align:center; margin: 24px 0;">
+        <a href="index.html" class="main-button">Back to Main Page</a>
+    </div>
+  <footer>
+    Kansas City Chiefs facts page
+  </footer>
+</body>
+</html>

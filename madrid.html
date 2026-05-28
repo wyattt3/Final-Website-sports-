@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Madrid Facts</title>
+  <style>
+    :root {
+      --blue: #00529f;
+      --gold: #febf00;
+      --navy: #1f2937;
+      --light: #f8fafc;
+      --card: #ffffff;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #eef5ff, #fffdf4);
+      color: var(--navy);
+    }
+    header {
+      background: linear-gradient(90deg, var(--blue), #003f7a);
+      color: white;
+      padding: 42px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.4rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .intro {
+      background: rgba(255,255,255,0.88);
+      border-left: 6px solid var(--gold);
+      padding: 18px 20px;
+      border-radius: 14px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .stat {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+      border: 1px solid #e5e7eb;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.5rem;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+    .stat span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+      border-top: 6px solid var(--gold);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--blue);
+    }
+    .card p, .card li {
+      color: #1f2937;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      font-weight: bold;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 18px 10px 32px;
+      font-size: 0.95rem;
+    }
+    .note {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Real Madrid Facts</h1>
+    <p>One of the most successful football clubs in the world</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <strong>Team snapshot:</strong> Real Madrid Club de Fútbol was founded in 1902, is based in Madrid, Spain, and plays home matches at the Santiago Bernabéu [web:7][web:1][web:72].
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <strong>1902</strong>
+        <span>Founded</span>
+      </div>
+      <div class="stat">
+        <strong>15</strong>
+        <span>Champions League titles</span>
+      </div>
+      <div class="stat">
+        <strong>36</strong>
+        <span>La Liga titles</span>
+      </div>
+      <div class="stat">
+        <strong>Bernabéu</strong>
+        <span>Home stadium</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="badge">History</div>
+        <h2>How they started</h2>
+        <ul>
+          <li>Founded in 1902 as Madrid Football Club.</li>
+          <li>One of the oldest and most famous clubs in Spain.</li>
+          <li>Joined the Royal Spanish Football Federation in 1909.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Titles</div>
+        <h2>Championships</h2>
+        <ul>
+          <li>Have won a record 15 European Cups / Champions League titles.</li>
+          <li>Also have 36 La Liga titles.</li>
+          <li>Won 20 Copa del Rey trophies.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Stadium</div>
+        <h2>Santiago Bernabéu</h2>
+        <ul>
+          <li>Home stadium of Real Madrid.</li>
+          <li>Located in Madrid, Spain.</li>
+          <li>One of the most famous football stadiums in the world.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Identity</div>
+        <h2>Team look and feel</h2>
+        <ul>
+          <li>Primary colors: white, blue, and gold.</li>
+          <li>Nickname: Los Blancos.</li>
+          <li>Known for their classic all-white kit.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Legends</div>
+        <h2>Notable players</h2>
+        <ul>
+          <li>Alfredo Di Stéfano</li>
+          <li>Ferenc Puskás</li>
+          <li>Raúl</li>
+          <li>Cristiano Ronaldo</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Fun fact</div>
+        <h2>Royal name</h2>
+        <p>The word “Real” means “Royal” in Spanish and was given to the club by King Alfonso XIII in 1920 [web:72][web:7].</p>
+      </div>
+    </section>
+
+    <p class="note">Sources used for the facts on this page: Britannica, FootballHistory.org, and Real Madrid history coverage [web:7][web:1][web:72].</p>
+  </main>
+    <div style="text-align:center; margin: 24px 0;">
+        <a href="index.html" class="main-button">Back to Main Page</a>
+    </div>
+  <footer>
+    Real Madrid facts page
+  </footer>
+</body>
+</html>

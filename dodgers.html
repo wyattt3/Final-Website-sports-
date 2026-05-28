@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Los Angeles Dodgers Facts</title>
+  <style>
+    :root {
+      --blue: #005a9c;
+      --red: #ef3e42;
+      --gold: #f2c038;
+      --navy: #1f2937;
+      --light: #f8fafc;
+      --card: #ffffff;
+      --muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #eef7ff, #fff7ef);
+      color: var(--navy);
+    }
+    header {
+      background: linear-gradient(90deg, var(--blue), #004a7f);
+      color: white;
+      padding: 42px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.4rem;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .intro {
+      background: rgba(255,255,255,0.88);
+      border-left: 6px solid var(--red);
+      padding: 18px 20px;
+      border-radius: 14px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .stat {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 14px 16px;
+      text-align: center;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+      border: 1px solid #e5e7eb;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.5rem;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+    .stat span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+      border-top: 6px solid var(--red);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: var(--blue);
+    }
+    .card p, .card li {
+      color: #1f2937;
+      line-height: 1.55;
+      margin: 0;
+    }
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      font-weight: bold;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 0.85rem;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 18px 10px 32px;
+      font-size: 0.95rem;
+    }
+    .note {
+      margin-top: 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Los Angeles Dodgers Facts</h1>
+    <p>One of baseball’s most iconic and successful franchises</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <strong>Team snapshot:</strong> The Los Angeles Dodgers were founded in 1883, officially adopted the Dodgers name in 1932, moved to Los Angeles in 1958, and play home games at Dodger Stadium [web:33][web:66][web:59][web:31].
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <strong>1883</strong>
+        <span>Founded</span>
+      </div>
+      <div class="stat">
+        <strong>9</strong>
+        <span>World Series championships</span>
+      </div>
+      <div class="stat">
+        <strong>26</strong>
+        <span>National League pennants</span>
+      </div>
+      <div class="stat">
+        <strong>1958</strong>
+        <span>Moved to Los Angeles</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <div class="badge">History</div>
+        <h2>How they started</h2>
+        <ul>
+          <li>Founded in 1883 in Brooklyn, New York.</li>
+          <li>Originally known by different names before becoming the Dodgers.</li>
+          <li>One of the oldest franchises in Major League Baseball.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Titles</div>
+        <h2>Championships</h2>
+        <ul>
+          <li>Won 9 World Series titles.</li>
+          <li>Have earned 26 National League pennants.</li>
+          <li>Known for being one of MLB’s most successful teams.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Stadium</div>
+        <h2>Dodger Stadium</h2>
+        <ul>
+          <li>Opened in 1962.</li>
+          <li>Located in Chavez Ravine in Los Angeles.</li>
+          <li>One of the most famous ballparks in baseball.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Identity</div>
+        <h2>Team look and feel</h2>
+        <ul>
+          <li>Primary colors: blue, red, and white.</li>
+          <li>Nickname: Dodgers.</li>
+          <li>Classic, clean branding with a strong baseball identity.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Legends</div>
+        <h2>Notable players</h2>
+        <ul>
+          <li>Jackie Robinson</li>
+          <li>Sandy Koufax</li>
+          <li>Fernando Valenzuela</li>
+          <li>Clayton Kershaw</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="badge">Fun fact</div>
+        <h2>West Coast move</h2>
+        <p>The Dodgers helped bring Major League Baseball to the West Coast, making them a major part of baseball history [web:59][web:68].</p>
+      </div>
+    </section>
+
+    <p class="note">Sources used for the facts on this page: MLB, Ballparks of Baseball, and Los Angeles history coverage [web:33][web:31][web:59][web:66].</p>
+  </main>
+    <div style="text-align:center; margin: 24px 0;">
+        <a href="index.html" class="main-button">Back to Main Page</a>
+    </div>
+  <footer>
+    Los Angeles Dodgers facts page
+  </footer>
+</body>
+</html>
